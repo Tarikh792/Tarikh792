@@ -38,6 +38,11 @@ Stack: Python, Streamlit, Groq, GPT-OSS 20B, and DDGS
 
 [View Vyrex repository](https://github.com/Tarikh792/Vyrex)
 
+### ORVYN — Biometric Desktop AI Assistant
+I built Orvyn, a push-to-talk (`Ctrl + O`) Windows 11 voice assistant powered by Gemini multimodal tool calling, offline ECAPA-TDNN speaker biometric verification, neural British text-to-speech with local ONNX fallback, Playwright browser automation, and native Windows system control.  
+**Stack:** Python, Google GenAI SDK (`gemini-3.5-flash-lite`), SpeechBrain (ECAPA-TDNN), Edge-TTS, Kokoro-ONNX, Playwright, PowerShell, Pydantic  
+[View Orvyn repository](https://github.com/Tarikh792/Orvyn)
+
 ### Noryx — MCP Knowledge Management Server
 
 I built Noryx, a Model Context Protocol (MCP) server that enables AI clients to interact with a local knowledge management system. The project implements tools for creating, reading, listing, and searching notes, with JSON-based storage and standardized client-server communication. I also tested the server using the official MCP Inspector and a custom Python MCP client.
