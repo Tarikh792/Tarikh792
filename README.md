@@ -1,89 +1,51 @@
 <div align="center">
 
-# Syed Ali Tarikh
+# Syed Ali Tarikh Raza
 
-**Artificial Intelligence · Python · Software Engineering**
+**I build and ship LLM applications in Python.**
 
-BS Artificial Intelligence · SZABIST Islamabad
+BS Artificial Intelligence, SZABIST Islamabad · Rawalpindi, Pakistan
 
-Building practical software and exploring intelligent systems.
+[TurnUp](https://myturnup.app) · [LinkedIn](https://www.linkedin.com/in/ali-tarikh-2178973a8) · [YouTube](https://www.youtube.com/@TurnUpApp) · [Email](mailto:tarikh7281@gmail.com)
 
 </div>
 
 ---
 
-## Featured Project
+## Main project: TurnUp
 
-### Klyro — AI Chatbot
+**An AI accountant app for small businesses, live on web and Android.** You type a sale, a payment or an expense in plain words. TurnUp drafts a balanced entry, and nothing reaches the books until a person approves it.
 
-I built Klyro, a conversational AI app with a Streamlit interface, Groq-powered streaming responses, and chat history. The project brings model integration, response streaming, and conversation management together in one Python application.
+- The AI picks from a fixed list of choices. It cannot post, approve or change a balance.
+- Every figure is calculated in deterministic Python code, not by the model.
+- PostgreSQL row-level security keeps each organization's records apart.
+- 900+ automated tests pass before a release.
 
-**Stack:** Python, Streamlit, Groq, and GPT-OSS 20B
+**Stack:** Django, PostgreSQL, React, TypeScript, Capacitor, Docker, Azure, Cloudflare Workers AI. Built with AI coding agents (Claude Code).
 
-[**View Klyro repository**](https://github.com/Tarikh792/Klyro)
+**[Open TurnUp](https://myturnup.app)** · **[Watch the two-minute video](https://www.youtube.com/watch?v=VOwQQJX3P5s)** · The source code is private.
 
-### Aethra — AI Document Research Assistant
+---
 
-I built Aethra, a Retrieval-Augmented Generation (RAG) application that lets users upload PDFs and ask questions about their content. The project combines text extraction, chunking, vector embeddings, semantic search, and Groq-powered responses with source references in a Streamlit interface.
+## Open projects
 
-**Stack:** Python, Streamlit, PyPDF, Sentence Transformers, NumPy, Groq, and GPT-OSS 20B
+| Project | What it does | Built with |
+|---|---|---|
+| **[Orvyn](https://github.com/Tarikh792/Orvyn)** | Push-to-talk Windows voice assistant that checks who is speaking, then controls apps, the browser and settings | Gemini, SpeechBrain, Playwright |
+| **[Solvyn](https://github.com/Tarikh792/Solvyn)** | Scores LLM answers on four metrics, tracks latency and tokens, and compares runs | Groq, Sentence Transformers, SQLite, Plotly |
+| **[Aethra](https://github.com/Tarikh792/Aethra)** | Answers questions about a PDF with source references. The retrieval is written without a RAG framework | Sentence Transformers, NumPy, Groq |
+| **[Vyrex](https://github.com/Tarikh792/Vyrex)** | Research agent that chooses between web search and a calculator, and returns source links | Groq function calling, DDGS |
+| **[Noryx](https://github.com/Tarikh792/Noryx)** | MCP server that gives AI clients five tools for creating and searching notes | MCP Python SDK, FastMCP |
+| **[Klyro](https://github.com/Tarikh792/Klyro)** | Chatbot with streamed replies and session history | Streamlit, Groq |
 
-**[View Aethra repository](https://github.com/Tarikh792/Aethra)**
+Each repository has a demo video.
 
-### Vyrex — AI Research & Productivity Agent
+---
 
-I built Vyrex, a tool-using AI agent that can perform web research, execute calculations, and generate structured responses with source references. The project combines LLM function calling, custom agent orchestration, tool execution, error handling, and activity tracking in an interactive Streamlit workspace.
+## Skills
 
-Stack: Python, Streamlit, Groq, GPT-OSS 20B, and DDGS
+**AI:** RAG, function calling, AI agents, Model Context Protocol, LLM evaluation, embeddings  
+**Backend:** Python, Django, REST APIs, PostgreSQL, SQLite  
+**Tools:** Docker, Azure, Linux, Git, Streamlit
 
-[View Vyrex repository](https://github.com/Tarikh792/Vyrex)
-
-### ORVYN — Biometric Desktop AI Assistant
-I built Orvyn, a push-to-talk (`Ctrl + O`) Windows 11 voice assistant powered by Gemini multimodal tool calling, offline ECAPA-TDNN speaker biometric verification, neural British text-to-speech with local ONNX fallback, Playwright browser automation, and native Windows system control.  
-**Stack:** Python, Google GenAI SDK (`gemini-3.5-flash-lite`), SpeechBrain (ECAPA-TDNN), Edge-TTS, Kokoro-ONNX, Playwright, PowerShell, Pydantic  
-[View Orvyn repository](https://github.com/Tarikh792/Orvyn)
-
-### Noryx — MCP Knowledge Management Server
-
-I built Noryx, a Model Context Protocol (MCP) server that enables AI clients to interact with a local knowledge management system. The project implements tools for creating, reading, listing, and searching notes, with JSON-based storage and standardized client-server communication. I also tested the server using the official MCP Inspector and a custom Python MCP client.
-
-Stack: Python, MCP Python SDK, FastMCP, JSON, and MCP Inspector
-
-**[View Noryx repository](https://github.com/Tarikh792/Noryx)**
-
-### SOLVYN — AI Evaluation Platform
-
-Built an AI evaluation workspace to measure LLM response similarity, latency, and token usage. Features custom evaluation datasets, interactive analytics, SQLite-based run history, experiment comparisons, and CSV reporting.
-
-**Stack:** Python, Streamlit, Groq, Sentence Transformers, Pandas, Plotly, SQLite
-
-**[View SOLVYN repository](https://github.com/Tarikh792/Solvyn)**
-
-## About Me
-
-I'm an Artificial Intelligence undergraduate at SZABIST Islamabad, focused on software engineering and applied AI. I'm interested in large language models, retrieval-augmented generation, and AI agents.
-
-I learn by building working applications, exploring how the tools I use are implemented, and testing how each component behaves. My long-term goal is to contribute to an engineering team that builds and maintains AI-powered software for real users.
-
-## Technical Focus
-
-| Area | Technologies and topics |
-| --- | --- |
-| Programming | Python |
-| AI foundations | Machine learning, neural networks, and natural language processing |
-| Development tools | Git, GitHub, and Jupyter Notebook |
-| Applied AI interests | Large language models, retrieval-augmented generation, and AI agents |
-| Software engineering interests | APIs, backend systems, testing, and evaluation |
-
-## Engineering Principles
-
-- **Understand the fundamentals.** Learn how libraries and frameworks work so I can reason about their behavior when something breaks.
-- **Break problems into parts.** Divide a feature into pieces I can implement and test independently.
-- **Build for reliability.** Prioritize correctness and keep the code readable enough to maintain.
-- **Improve through feedback.** Use debugging, testing, and feedback to guide the next revision.
-
-## Current Direction
-
-I'm developing practical experience in Python, model integration, retrieval systems, and AI evaluation. I'm especially interested in how to test an AI feature, understand why it fails, and measure whether a change improves it.
-
-[**View all my repositories**](https://github.com/Tarikh792?tab=repositories)
+Open to AI engineering internships, junior roles and freelance projects.
